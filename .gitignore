@@ -1,0 +1,5 @@
+*.elf
+*.map
+*.bootloader.bin
+*.partitions.bin
+*.merged.bin
