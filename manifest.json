@@ -1,12 +1,12 @@
 {
   "c6": {
-    "version": "1.2",
-    "notes": "BLE + auto-zmierzch + alarm 60°C + ciągły ducking wstecznego",
+    "version": "1.3",
+    "notes": "Opcja zapisywania średniego spalania na trasę + BLE + auto-zmierzch + alarm 60°C",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
     "version": "1.2",
-    "notes": "Ducking 6% przy cofaniu + wyraźniejsze gongi + pasywny CAN + wersja w telemetrii",
+    "notes": "Ducking 6% przy cofaniu + wyraźniejsze gongi + pasywny CAN",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/wroom/micra_wroom_audio_obd.ino.bin"
   }
 }
