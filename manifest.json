@@ -1,7 +1,7 @@
 {
   "c6": {
-    "version": "1.5",
-    "notes": "Wyciszanie muzyki tylko gdy czujniki widzą przeszkodę (<180 cm)",
+    "version": "1.6",
+    "notes": "Pełny zasięg wyświetlania radaru cofania do 250 cm (pikanie i ściszenie nadal od 180 cm)",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
