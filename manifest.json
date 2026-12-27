@@ -1,12 +1,12 @@
 {
   "c6": {
-    "version": "1.4",
-    "notes": "Progresywne tempo pikania PDC (6 stopni) + stały ducking muzyki na wstecznym",
+    "version": "1.5",
+    "notes": "Wyciszanie muzyki tylko gdy czujniki widzą przeszkodę (<180 cm)",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
-    "version": "1.4",
-    "notes": "Głębokie wyciszenie muzyki (-30 dB z płynnym fade) przy cofaniu + łagodne pikanie PDC",
+    "version": "1.5",
+    "notes": "Głośniejsze tło muzyki przy cofaniu + bardzo miękki smooth fade-in/fade-out",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/wroom/micra_wroom_audio_obd.ino.bin"
   }
 }
