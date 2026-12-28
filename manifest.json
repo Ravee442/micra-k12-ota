@@ -1,12 +1,12 @@
 {
   "c6": {
-    "version": "1.7",
-    "notes": "Bardzo powolne pikanie także dla dalekich przeszkód (180–250 cm co 1.2 s)",
+    "version": "1.8",
+    "notes": "Obsługa bezprzewodowego panelu 5 przycisków w drzwiach (+, -, <<, •, >> + długi klik Dzień/Noc)",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
-    "version": "1.6",
-    "notes": "Wyraźna muzyka w tle (-12 dB zamiast ciszy) + prawdziwy płynny smooth fade (0.5 s)",
+    "version": "1.7",
+    "notes": "Obsługa Poprzedniego utworu (<<) i płynnej regulacji głośności (+ / -) z panelu w drzwiach",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/wroom/micra_wroom_audio_obd.ino.bin"
   }
 }
