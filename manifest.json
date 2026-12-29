@@ -5,8 +5,8 @@
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
-    "version": "1.7",
-    "notes": "Obsługa Poprzedniego utworu (<<) i płynnej regulacji głośności (+ / -) z panelu w drzwiach",
+    "version": "1.8",
+    "notes": "Natychmiastowe Pauza/Play bez 3s zwłoki Samsunga + szybsze auto-łączenie BT po zapłonie",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/wroom/micra_wroom_audio_obd.ino.bin"
   }
 }
