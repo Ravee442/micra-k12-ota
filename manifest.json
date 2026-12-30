@@ -1,7 +1,7 @@
 {
   "c6": {
-    "version": "1.8",
-    "notes": "Obsługa bezprzewodowego panelu 5 przycisków w drzwiach (+, -, <<, •, >> + długi klik Dzień/Noc)",
+    "version": "1.9",
+    "notes": "Ustawiana temperatura nagrzania silnika (50–90°C) + tryb animacji zawsze po osiągnięciu progu",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
