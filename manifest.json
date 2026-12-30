@@ -5,8 +5,8 @@
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
-    "version": "1.9",
-    "notes": "Głośniejszy poziom bazowy AUX (72% zamiast 50%) pod fabryczne VOL 17 radia",
+    "version": "2.0",
+    "notes": "Powrót do krystalicznie czystego poziomu AUX 50% (-6 dB, zero buczenia)",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/wroom/micra_wroom_audio_obd.ino.bin"
   }
 }
