@@ -5,8 +5,8 @@
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/c6/micra_c6_hud.ino.bin"
   },
   "wroom": {
-    "version": "1.8",
-    "notes": "Natychmiastowe Pauza/Play bez 3s zwłoki Samsunga + szybsze auto-łączenie BT po zapłonie",
+    "version": "1.9",
+    "notes": "Głośniejszy poziom bazowy AUX (72% zamiast 50%) pod fabryczne VOL 17 radia",
     "url": "https://raw.githubusercontent.com/Ravee442/micra-k12-ota/main/wroom/micra_wroom_audio_obd.ino.bin"
   }
 }
